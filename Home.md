@@ -3,6 +3,8 @@
 
 [API Documentation](http://first.wpi.edu/FRC/roborio/release/docs/java/)
 
+[Xbox controller mapping](http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/XboxController.html)
+
 [Inspiration](https://www.youtube.com/watch?v=KxGRhd_iWuE)
 
 
