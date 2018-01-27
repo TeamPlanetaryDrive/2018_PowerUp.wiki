@@ -5,6 +5,8 @@
 
 [Xbox controller mapping](http://first.wpi.edu/FRC/roborio/release/docs/java/edu/wpi/first/wpilibj/XboxController.html)
 
+[Season manual](https://firstfrc.blob.core.windows.net/frc2018/Manual/2018FRCGameSeasonManual.pdf)
+
 [Inspiration](https://www.youtube.com/watch?v=KxGRhd_iWuE)
 
 
