@@ -7,6 +7,8 @@
 
 [Season manual](https://firstfrc.blob.core.windows.net/frc2018/Manual/2018FRCGameSeasonManual.pdf)
 
+[If nothing else do this](https://i.imgur.com/06gjYIH.png)
+
 [Inspiration](https://www.youtube.com/watch?v=KxGRhd_iWuE)
 
 
